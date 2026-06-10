@@ -1,7 +1,11 @@
 import mongoose from "mongoose";
 
 const userSchema = new mongoose.Schema({
-    name:{
+    first_name:{
+        type:String,
+        required:true
+    },
+    last_name:{
         type:String,
         required:true
     },
@@ -12,8 +16,9 @@ const userSchema = new mongoose.Schema({
     },
     password:{
         type:String,
-        required:true
-    }
+        required:true,
+    },
+    
 })
 
 const User= mongoose.model("User",userSchema);

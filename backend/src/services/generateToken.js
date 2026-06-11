@@ -7,6 +7,7 @@ export const generateAccessToken=(user)=>{
             id:user._id,
             first_name:user.first_name,
             email:user.email,
+            role:user.role,
 
         },
         process.env.ACCESS_TOKEN_SECRET,

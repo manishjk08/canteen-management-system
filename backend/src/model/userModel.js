@@ -7,7 +7,6 @@ const userSchema = new mongoose.Schema({
     },
     last_name:{
         type:String,
-        required:true
     },
     email:{ 
         type:String,
@@ -18,6 +17,11 @@ const userSchema = new mongoose.Schema({
         type:String,
         required:true,
     },
+    role:{
+        type:String,
+        enum:["CANTEEN_ADMIN","EMPLOYEE"],
+        default:"EMPLOYEE"
+    }
     
 })
 

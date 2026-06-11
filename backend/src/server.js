@@ -6,6 +6,7 @@ import cookieParser from "cookie-parser";
 import { notFound, errorHandler } from "./middleware/errorHandler.js";
 import connectDB from "./config/db.js";
 import authRoutes from "./routes/authRoutes.js";
+import menuRoutes from './routes/menuRoutes.js'
 import dotenv from "dotenv";
 
 dotenv.config();
@@ -28,7 +29,7 @@ app.use(cookieParser());
 
 // use routes
 app.use("/api/auth", authRoutes);
-
+app.use("/api/menus", menuRoutes)
 
 
 //error handler
